@@ -7,36 +7,10 @@ X-WR-CALDESC:Top 25 NCAA Football head-to-head matchups only (past 24 hours
   + next 3 weeks).
 X-WR-CALNAME:College Football Top25 H2H
 BEGIN:VEVENT
-DESCRIPTION:TV: CBS\n\n2nd 0:00: 28-3\n\nCalendar by Kevin Bowling\nhttp://
+DESCRIPTION:TV: NBC\n\nOT 0:00: 33-27\n\nCalendar by Kevin Bowling\nhttp://
  kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261128T233000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261128T203000Z
-LOCATION:Rose Bowl\, Pasadena\, CA\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #15 USC at #9 UCLA
-TRANSP:OPAQUE
-UID:401858543-h2h@kevbowl.github.io
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: SEC Network\n\n2nd 7:16: 0-17\n\nCalendar by Kevin Bowling\
- nhttp://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261129T001500Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261128T211500Z
-LOCATION:Memorial Stadium\, Columbia\, MO\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #17 Oklahoma at #23 Missouri
-TRANSP:OPAQUE
-UID:401856763-h2h@kevbowl.github.io
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: NBC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
- nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261129T033000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261129T003000Z
 LOCATION:Autzen Stadium\, Eugene\, OR\, USA
 SEQUENCE:0
@@ -44,14 +18,41 @@ STATUS:CONFIRMED
 SUMMARY:🏈 #24 Washington at #12 Oregon
 TRANSP:OPAQUE
 UID:401858541-h2h@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401858541/washingto
- n-oregon
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: CBS\n\nFinal: 45-10\n\nCalendar by Kevin Bowling\nhttp://ke
+ vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261128T233000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261128T203000Z
+LOCATION:Rose Bowl\, Pasadena\, CA\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #15 USC at #9 UCLA
+TRANSP:OPAQUE
+UID:401858543-h2h@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: SEC Network\n\nFinal: 34-31\n\nCalendar by Kevin Bowling\nh
+ ttp://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261129T001500Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261128T211500Z
+LOCATION:Memorial Stadium\, Columbia\, MO\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #17 Oklahoma at #23 Missouri
+TRANSP:OPAQUE
+UID:401856763-h2h@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401856763/oklahoma-
+ missouri
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261205T040000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261205T010000Z
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
 SEQUENCE:0
@@ -66,7 +67,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261205T200000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261205T170000Z
 LOCATION:Bank of America Stadium\, Charlotte\, NC\, USA
 SEQUENCE:0
@@ -81,7 +82,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261206T000000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261205T210000Z
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
 SEQUENCE:0

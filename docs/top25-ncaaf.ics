@@ -6,10 +6,49 @@ VERSION:2.0
 X-WR-CALDESC:Top 25 NCAA Football games (past 24 hours + next 3 weeks).
 X-WR-CALNAME:College Football Top 25
 BEGIN:VEVENT
-DESCRIPTION:TV: ABC\n\n2nd 0:00: 0-35\n\nCalendar by Kevin Bowling\nhttp://
+DESCRIPTION:TV: NBC\n\nOT 0:00: 33-27\n\nCalendar by Kevin Bowling\nhttp://
  kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261129T033000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261129T003000Z
+LOCATION:Autzen Stadium\, Eugene\, OR\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #24 Washington at #12 Oregon
+TRANSP:OPAQUE
+UID:401858541@kevbowl.github.io
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: Fox\n\n3rd 9:46: 7-42\n\nCalendar by Kevin Bowling\nhttp://
+ kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261129T050000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261129T020000Z
+LOCATION:Casino Del Sol Stadium\, Tucson\, AZ\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 Arizona St at #16 Arizona
+TRANSP:OPAQUE
+UID:401856873@kevbowl.github.io
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: ESPN2\n\n3rd 12:56: 13-14\n\nCalendar by Kevin Bowling\nhtt
+ p://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261129T053000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261129T023000Z
+LOCATION:TDECU Stadium\, Houston\, TX\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 Baylor at #18 Houston
+TRANSP:OPAQUE
+UID:401856874@kevbowl.github.io
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: ABC\n\nFinal: 0-63\n\nCalendar by Kevin Bowling\nhttp://kev
+ inbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261128T233000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261128T203000Z
 LOCATION:Sanford Stadium\, Athens\, GA\, USA
 SEQUENCE:0
@@ -17,65 +56,14 @@ STATUS:CONFIRMED
 SUMMARY:🏈 Georgia Tech at #1 Georgia
 TRANSP:OPAQUE
 UID:401856760@kevbowl.github.io
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: ESPN\; Disney+\n\n2nd 0:00: 7-10\n\nCalendar by Kevin Bowli
- ng\nhttp://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling
- .me
-DTEND:20261128T233000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261128T203000Z
-LOCATION:Allegacy Federal Credit Union Stadium\, Winston-Salem\, NC\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 Duke at #8 Wake Forest
-TRANSP:OPAQUE
-UID:401858312@kevbowl.github.io
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: CBS\n\n2nd 0:00: 28-3\n\nCalendar by Kevin Bowling\nhttp://
- kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261128T233000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261128T203000Z
-LOCATION:Rose Bowl\, Pasadena\, CA\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #15 USC at #9 UCLA
-TRANSP:OPAQUE
-UID:401858543@kevbowl.github.io
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: Fox\n\n2nd 0:00: 10-14\n\nCalendar by Kevin Bowling\nhttp:/
- /kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261128T233000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261128T203000Z
-LOCATION:LaVell Edwards Stadium\, Provo\, UT\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 Cincinnati at #10 BYU
-TRANSP:OPAQUE
-UID:401856876@kevbowl.github.io
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: SEC Network\n\n2nd 7:16: 0-17\n\nCalendar by Kevin Bowling\
- nhttp://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261129T001500Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261128T211500Z
-LOCATION:Memorial Stadium\, Columbia\, MO\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #17 Oklahoma at #23 Missouri
-TRANSP:OPAQUE
-UID:401856763@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401856760/georgia-t
+ ech-georgia
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nFinal: 52-17\n\nCalendar by Kevin Bowling\nhttp://ke
  vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261128T200000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261128T170000Z
 LOCATION:JMA Wireless Dome\, Syracuse\, NY\, USA
 SEQUENCE:0
@@ -87,10 +75,40 @@ URL:https://www.espn.com/college-football/game/_/gameId/401858314/notre-dam
  e-syracuse
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:TV: ESPN\n\nFinal: 26-12\n\nCalendar by Kevin Bowling\nhttp://k
+ evinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261129T030000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261129T000000Z
+LOCATION:FirstBank Stadium\, Nashville\, TN\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #5 Tennessee at Vanderbilt
+TRANSP:OPAQUE
+UID:401856765@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401856765/tennessee
+ -vanderbilt
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: ABC\; Disney+\n\nFinal: 30-23\n\nCalendar by Kevin Bowling\
+ nhttp://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261129T033000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261129T003000Z
+LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 Auburn at #6 Alabama
+TRANSP:OPAQUE
+UID:401856757@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401856757/auburn-al
+ abama
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nFinal: 11-45\n\nCalendar by Kevin Bowling\nhttp://k
  evinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261128T200000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261128T170000Z
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
 SEQUENCE:0
@@ -102,10 +120,84 @@ URL:https://www.espn.com/college-football/game/_/gameId/401858311/boston-co
  llege-miami
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:TV: ESPN\; Disney+\n\nFinal: 7-31\n\nCalendar by Kevin Bowling\
+ nhttp://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261128T233000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261128T203000Z
+LOCATION:Allegacy Federal Credit Union Stadium\, Winston-Salem\, NC\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 Duke at #8 Wake Forest
+TRANSP:OPAQUE
+UID:401858312@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401858312/duke-wake
+ -forest
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: CBS\n\nFinal: 45-10\n\nCalendar by Kevin Bowling\nhttp://ke
+ vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261128T233000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261128T203000Z
+LOCATION:Rose Bowl\, Pasadena\, CA\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #15 USC at #9 UCLA
+TRANSP:OPAQUE
+UID:401858543@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: Fox\n\nFinal: 10-42\n\nCalendar by Kevin Bowling\nhttp://ke
+ vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261128T233000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261128T203000Z
+LOCATION:LaVell Edwards Stadium\, Provo\, UT\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 Cincinnati at #10 BYU
+TRANSP:OPAQUE
+UID:401856876@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401856876/cincinnat
+ i-byu
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: FS1\n\nFinal: 14-41\n\nCalendar by Kevin Bowling\nhttp://ke
+ vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261129T030000Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261129T000000Z
+LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 Purdue at #14 Indiana
+TRANSP:OPAQUE
+UID:401858538@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401858538/purdue-in
+ diana
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: SEC Network\n\nFinal: 34-31\n\nCalendar by Kevin Bowling\nh
+ ttp://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261129T001500Z
+DTSTAMP:20261129T042757Z
+DTSTART:20261128T211500Z
+LOCATION:Memorial Stadium\, Columbia\, MO\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #17 Oklahoma at #23 Missouri
+TRANSP:OPAQUE
+UID:401856763@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401856763/oklahoma-
+ missouri
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:TV: ESPN2\n\nFinal: 21-24\n\nCalendar by Kevin Bowling\nhttp://
  kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261128T200000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261128T170000Z
 LOCATION:Kroger Field\, Lexington\, KY\, USA
 SEQUENCE:0
@@ -120,7 +212,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: Fox\n\nFinal: 0-45\n\nCalendar by Kevin Bowling\nhttp://kev
  inbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261128T200000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261128T170000Z
 LOCATION:Ohio Stadium\, Columbus\, OH\, USA
 SEQUENCE:0
@@ -132,130 +224,10 @@ URL:https://www.espn.com/college-football/game/_/gameId/401858540/michigan-
  ohio-state
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
- \nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261129T030000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261129T000000Z
-LOCATION:FirstBank Stadium\, Nashville\, TN\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #5 Tennessee at Vanderbilt
-TRANSP:OPAQUE
-UID:401856765@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401856765/tennessee
- -vanderbilt
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: FS1\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
- nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261129T030000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261129T000000Z
-LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 Purdue at #14 Indiana
-TRANSP:OPAQUE
-UID:401858538@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401858538/purdue-in
- diana
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: ABC\; Disney+\n\nCalendar by Kevin Bowling\nhttp://kevinbow
- ling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261129T033000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261129T003000Z
-LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 Auburn at #6 Alabama
-TRANSP:OPAQUE
-UID:401856757@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401856757/auburn-al
- abama
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: NBC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
- nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261129T033000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261129T003000Z
-LOCATION:Autzen Stadium\, Eugene\, OR\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #24 Washington at #12 Oregon
-TRANSP:OPAQUE
-UID:401858541@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401858541/washingto
- n-oregon
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: Fox\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
- nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261129T050000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261129T020000Z
-LOCATION:Casino Del Sol Stadium\, Tucson\, AZ\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 Arizona St at #16 Arizona
-TRANSP:OPAQUE
-UID:401856873@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401856873/arizona-s
- t-arizona
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: ESPN2\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\
- n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261129T053000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261129T023000Z
-LOCATION:TDECU Stadium\, Houston\, TX\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 Baylor at #18 Houston
-TRANSP:OPAQUE
-UID:401856874@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401856874/baylor-ho
- uston
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: Fox\n\nFinal: 28-52\n\nCalendar by Kevin Bowling\nhttp://ke
- vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261128T050000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261128T020000Z
-LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 West Virginia at #2 Utah
-TRANSP:OPAQUE
-UID:401856880@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401856880/west-virg
- inia-utah
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: ABC\n\nFinal: 16-6\n\nCalendar by Kevin Bowling\nhttp://kev
- inbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261128T033000Z
-DTSTAMP:20261128T230620Z
-DTSTART:20261128T003000Z
-LOCATION:Kyle Field\, College Station\, TX\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #3 Texas at Texas A&M
-TRANSP:OPAQUE
-UID:401856756@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401856756/texas-tex
- as-am
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261205T040000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261205T010000Z
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
 SEQUENCE:0
@@ -270,7 +242,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261205T200000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261205T170000Z
 LOCATION:Bank of America Stadium\, Charlotte\, NC\, USA
 SEQUENCE:0
@@ -285,7 +257,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261206T000000Z
-DTSTAMP:20261128T230620Z
+DTSTAMP:20261129T042757Z
 DTSTART:20261205T210000Z
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
 SEQUENCE:0
