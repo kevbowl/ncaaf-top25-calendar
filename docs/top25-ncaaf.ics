@@ -9,12 +9,12 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261205T040000Z
-DTSTAMP:20261201T191010Z
+DTSTAMP:20261202T191315Z
 DTSTART:20261205T010000Z
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:🏈 #11 Texas Tech at #2 Utah
+SUMMARY:🏈 #9 Texas Tech at #2 Utah
 TRANSP:OPAQUE
 UID:401869533@kevbowl.github.io
 URL:https://www.espn.com/college-football/game/_/gameId/401869533/texas-tec
@@ -24,12 +24,12 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261205T200000Z
-DTSTAMP:20261201T191010Z
+DTSTAMP:20261202T191315Z
 DTSTART:20261205T170000Z
 LOCATION:Bank of America Stadium\, Charlotte\, NC\, USA
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:🏈 #8 Wake Forest at #7 Miami
+SUMMARY:🏈 #7 Wake Forest at #6 Miami
 TRANSP:OPAQUE
 UID:401858318@kevbowl.github.io
 URL:https://www.espn.com/college-football/game/_/gameId/401858318/wake-fore
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261206T000000Z
-DTSTAMP:20261201T191010Z
+DTSTAMP:20261202T191315Z
 DTSTART:20261205T210000Z
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
 SEQUENCE:0
@@ -54,15 +54,15 @@ BEGIN:VEVENT
 DESCRIPTION:TV: Fox\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261206T040000Z
-DTSTAMP:20261201T191010Z
+DTSTAMP:20261202T191315Z
 DTSTART:20261206T010000Z
 LOCATION:Lucas Oil Stadium\, Indianapolis\, IN\, USA
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:🏈 #14 Indiana at #9 UCLA
+SUMMARY:🏈 #14 UCLA at #11 Indiana
 TRANSP:OPAQUE
 UID:401869534@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401869534/indiana-u
- cla
+URL:https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indi
+ ana
 END:VEVENT
 END:VCALENDAR
