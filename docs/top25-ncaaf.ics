@@ -6,10 +6,10 @@ VERSION:2.0
 X-WR-CALDESC:Top 25 NCAA Football games (past 24 hours + next 3 weeks).
 X-WR-CALNAME:College Football Top 25
 BEGIN:VEVENT
-DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
- nFind a mistake? Email me: hello@kevinbowling.me
+DESCRIPTION:TV: ABC\n\n4th 4:19: 31-31\n\nCalendar by Kevin Bowling\nhttp:/
+ /kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261205T200000Z
-DTSTAMP:20261205T160730Z
+DTSTAMP:20261205T225529Z
 DTSTART:20261205T170000Z
 LOCATION:Bank of America Stadium\, Charlotte\, NC\, USA
 SEQUENCE:0
@@ -17,14 +17,12 @@ STATUS:CONFIRMED
 SUMMARY:🏈 #7 Wake Forest at #6 Miami
 TRANSP:OPAQUE
 UID:401858318@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401858318/wake-fore
- st-miami
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261206T000000Z
-DTSTAMP:20261205T160730Z
+DTSTAMP:20261205T225529Z
 DTSTART:20261205T210000Z
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
 SEQUENCE:0
@@ -39,7 +37,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: Fox\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261206T040000Z
-DTSTAMP:20261205T160730Z
+DTSTAMP:20261205T225529Z
 DTSTART:20261206T010000Z
 LOCATION:Lucas Oil Stadium\, Indianapolis\, IN\, USA
 SEQUENCE:0
@@ -54,7 +52,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nFinal: 33-34\n\nCalendar by Kevin Bowling\nhttp://ke
  vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261205T040000Z
-DTSTAMP:20261205T160730Z
+DTSTAMP:20261205T225529Z
 DTSTART:20261205T010000Z
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
 SEQUENCE:0
