@@ -6,10 +6,23 @@ VERSION:2.0
 X-WR-CALDESC:Top 25 NCAA Football games (past 24 hours + next 3 weeks).
 X-WR-CALNAME:College Football Top 25
 BEGIN:VEVENT
-DESCRIPTION:TV: ABC\n\n2nd 0:00: 10-24\n\nCalendar by Kevin Bowling\nhttp:/
+DESCRIPTION:TV: Fox\n\n3rd 0:30: 14-24\n\nCalendar by Kevin Bowling\nhttp:/
  /kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261206T040000Z
+DTSTAMP:20261206T034134Z
+DTSTART:20261206T010000Z
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #14 UCLA at #11 Indiana
+TRANSP:OPAQUE
+UID:401869534@kevbowl.github.io
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: ABC\n\nFinal: 17-34\n\nCalendar by Kevin Bowling\nhttp://ke
+ vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261206T000000Z
-DTSTAMP:20261206T000556Z
+DTSTAMP:20261206T034134Z
 DTSTART:20261205T210000Z
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
 SEQUENCE:0
@@ -17,12 +30,14 @@ STATUS:CONFIRMED
 SUMMARY:🏈 #3 Texas at #1 Georgia
 TRANSP:OPAQUE
 UID:401869545@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401869545/texas-geo
+ rgia
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nFinal: 34-31\n\nCalendar by Kevin Bowling\nhttp://ke
  vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261205T200000Z
-DTSTAMP:20261206T000556Z
+DTSTAMP:20261206T034134Z
 DTSTART:20261205T170000Z
 LOCATION:Bank of America Stadium\, Charlotte\, NC\, USA
 SEQUENCE:0
@@ -32,35 +47,5 @@ TRANSP:OPAQUE
 UID:401858318@kevbowl.github.io
 URL:https://www.espn.com/college-football/game/_/gameId/401858318/wake-fore
  st-miami
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: Fox\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
- nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261206T040000Z
-DTSTAMP:20261206T000556Z
-DTSTART:20261206T010000Z
-LOCATION:Lucas Oil Stadium\, Indianapolis\, IN\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #14 UCLA at #11 Indiana
-TRANSP:OPAQUE
-UID:401869534@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indi
- ana
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: ABC\n\nFinal: 33-34\n\nCalendar by Kevin Bowling\nhttp://ke
- vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261205T040000Z
-DTSTAMP:20261206T000556Z
-DTSTART:20261205T010000Z
-LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #9 Texas Tech at #2 Utah
-TRANSP:OPAQUE
-UID:401869533@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401869533/texas-tec
- h-utah
 END:VEVENT
 END:VCALENDAR
