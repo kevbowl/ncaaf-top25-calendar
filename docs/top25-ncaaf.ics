@@ -9,7 +9,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\; ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowlin
  g.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261219T200000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261219T170000Z
 LOCATION:Neyland Stadium\, Knoxville\, TN\, USA
 SEQUENCE:0
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: TNT\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261219T233000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261219T203000Z
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX\, USA
 SEQUENCE:0
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: TNT\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261220T033000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261220T003000Z
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
 SEQUENCE:0
@@ -54,7 +54,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nFinal: 21-31\n\nCalendar by Kevin Bowling\nhttp://k
  evinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261219T040000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261219T010000Z
 LOCATION:LaVell Edwards Stadium\, Provo\, UT\, USA
 SEQUENCE:0
@@ -66,25 +66,10 @@ URL:https://www.espn.com/college-football/game/_/gameId/401874295/indiana-b
  yu
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:TV: ESPN\n\nFinal: 27-37\n\nCalendar by Kevin Bowling\nhttp://k
- evinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261218T223000Z
-DTSTAMP:20261219T095030Z
-DTSTART:20261218T193000Z
-LOCATION:Raymond James Stadium\, Tampa\, FL\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 Cincinnati at #13 Alabama
-TRANSP:OPAQUE
-UID:401874406@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401874406/cincinnat
- i-alabama
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261223T043000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261223T013000Z
 LOCATION:Independence Stadium\, Shreveport\, LA\, USA
 SEQUENCE:0
@@ -99,7 +84,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: CW\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\n
  Find a mistake? Email me: hello@kevinbowling.me
 DTEND:20261229T010000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261228T220000Z
 LOCATION:Snapdragon Stadium\, San Diego\, CA\, USA
 SEQUENCE:0
@@ -114,7 +99,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261230T050000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261230T020000Z
 LOCATION:Alamodome\, San Antonio\, TX\, USA
 SEQUENCE:0
@@ -129,7 +114,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261230T193000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261230T163000Z
 LOCATION:EverBank Stadium\, Jacksonville\, FL\, USA
 SEQUENCE:0
@@ -144,7 +129,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261230T230000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261230T200000Z
 LOCATION:Nissan Stadium\, Nashville\, TN\, USA
 SEQUENCE:0
@@ -159,7 +144,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: TNT\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261231T033000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261231T003000Z
 LOCATION:State Farm Stadium\, Glendale\, AZ\, USA
 SEQUENCE:0
@@ -173,7 +158,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261231T200000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261231T170000Z
 LOCATION:Raymond James Stadium\, Tampa\, FL\, USA
 SEQUENCE:0
@@ -188,7 +173,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: CBS\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261231T220000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261231T190000Z
 LOCATION:Sun Bowl\, El Paso\, TX\, USA
 SEQUENCE:0
@@ -202,7 +187,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261231T234500Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20261231T204500Z
 LOCATION:Allegiant Stadium\, Las Vegas\, NV\, USA
 SEQUENCE:0
@@ -217,7 +202,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: TNT\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270101T200000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20270101T170000Z
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
 SEQUENCE:0
@@ -232,7 +217,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\; ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowlin
  g.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T000000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20270101T210000Z
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
 SEQUENCE:0
@@ -247,7 +232,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T040000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20270102T010000Z
 LOCATION:Rose Bowl\, Pasadena\, CA\, USA
 SEQUENCE:0
@@ -262,7 +247,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T200000Z
-DTSTAMP:20261219T095030Z
+DTSTAMP:20261219T193041Z
 DTSTART:20270102T170000Z
 LOCATION:Camping World Stadium\, Orlando\, FL\, USA
 SEQUENCE:0
