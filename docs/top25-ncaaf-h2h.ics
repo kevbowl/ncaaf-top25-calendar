@@ -7,10 +7,10 @@ X-WR-CALDESC:Top 25 NCAA Football head-to-head matchups only (past 24 hours
   + next 3 weeks).
 X-WR-CALNAME:College Football Top25 H2H
 BEGIN:VEVENT
-DESCRIPTION:TV: TNT\n\n4th 2:00: 18-44\n\nCalendar by Kevin Bowling\nhttp:/
- /kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DESCRIPTION:TV: TNT\n\nFinal: 18-44\n\nCalendar by Kevin Bowling\nhttp://ke
+ vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261219T233000Z
-DTSTAMP:20261220T024444Z
+DTSTAMP:20261220T085114Z
 DTSTART:20261219T203000Z
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX\, USA
 SEQUENCE:0
@@ -18,12 +18,14 @@ STATUS:CONFIRMED
 SUMMARY:🏈 #12 Boise St at #5 Texas
 TRANSP:OPAQUE
 UID:401874297-h2h@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-
+ texas
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:TV: ABC\; ESPN\n\nFinal: 25-24\n\nCalendar by Kevin Bowling\nht
  tp://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261219T200000Z
-DTSTAMP:20261220T024444Z
+DTSTAMP:20261220T085114Z
 DTSTART:20261219T170000Z
 LOCATION:Neyland Stadium\, Knoxville\, TN\, USA
 SEQUENCE:0
@@ -35,10 +37,10 @@ URL:https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenn
  essee
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:TV: TNT\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
- nFind a mistake? Email me: hello@kevinbowling.me
+DESCRIPTION:TV: TNT\n\nFinal: 33-35\n\nCalendar by Kevin Bowling\nhttp://ke
+ vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261220T033000Z
-DTSTAMP:20261220T024444Z
+DTSTAMP:20261220T085114Z
 DTSTART:20261220T003000Z
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
 SEQUENCE:0
@@ -53,7 +55,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261230T050000Z
-DTSTAMP:20261220T024444Z
+DTSTAMP:20261220T085114Z
 DTSTART:20261230T020000Z
 LOCATION:Alamodome\, San Antonio\, TX\, USA
 SEQUENCE:0
@@ -65,10 +67,25 @@ URL:https://www.espn.com/college-football/game/_/gameId/401874426/houston-o
  regon
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:TV: TNT\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
+ nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261231T033000Z
+DTSTAMP:20261220T085114Z
+DTSTART:20261231T003000Z
+LOCATION:State Farm Stadium\, Glendale\, AZ\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #7 Miami at #2 Utah
+TRANSP:OPAQUE
+UID:401874299-h2h@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401874299/miami-uta
+ h
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20261231T234500Z
-DTSTAMP:20261220T024444Z
+DTSTAMP:20261220T085114Z
 DTSTART:20261231T204500Z
 LOCATION:Allegiant Stadium\, Las Vegas\, NV\, USA
 SEQUENCE:0
@@ -83,7 +100,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: TNT\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270101T200000Z
-DTSTAMP:20261220T024444Z
+DTSTAMP:20261220T085114Z
 DTSTART:20270101T170000Z
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
 SEQUENCE:0
@@ -98,7 +115,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\; ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowlin
  g.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T000000Z
-DTSTAMP:20261220T024444Z
+DTSTAMP:20261220T085114Z
 DTSTART:20270101T210000Z
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
 SEQUENCE:0
@@ -110,25 +127,10 @@ URL:https://www.espn.com/college-football/game/_/gameId/401874342/byu-georg
  ia
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
- nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20270102T200000Z
-DTSTAMP:20261220T024444Z
-DTSTART:20270102T170000Z
-LOCATION:Camping World Stadium\, Orlando\, FL\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #14 Oklahoma at #25 Wisconsin
-TRANSP:OPAQUE
-UID:401874432-h2h@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401874432/oklahoma-
- wisconsin
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T040000Z
-DTSTAMP:20261220T024444Z
+DTSTAMP:20261220T085114Z
 DTSTART:20270102T010000Z
 LOCATION:Rose Bowl\, Pasadena\, CA\, USA
 SEQUENCE:0
@@ -138,5 +140,20 @@ TRANSP:OPAQUE
 UID:401874321-h2h@kevbowl.github.io
 URL:https://www.espn.com/college-football/game/_/gameId/401874321/texas-wak
  e-forest
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
+ nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20270102T200000Z
+DTSTAMP:20261220T085114Z
+DTSTART:20270102T170000Z
+LOCATION:Camping World Stadium\, Orlando\, FL\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #14 Oklahoma at #25 Wisconsin
+TRANSP:OPAQUE
+UID:401874432-h2h@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401874432/oklahoma-
+ wisconsin
 END:VEVENT
 END:VCALENDAR
