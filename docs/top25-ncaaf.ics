@@ -6,54 +6,10 @@ VERSION:2.0
 X-WR-CALDESC:Top 25 NCAA Football games (past 24 hours + next 3 weeks).
 X-WR-CALNAME:College Football Top 25
 BEGIN:VEVENT
-DESCRIPTION:TV: ESPN\n\nFinal: 24-35\n\nCalendar by Kevin Bowling\nhttp://k
- evinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261231T234500Z
-DTSTAMP:20270101T040955Z
-DTSTART:20261231T204500Z
-LOCATION:Allegiant Stadium\, Las Vegas\, NV\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #12 USC at #21 Ole Miss
-TRANSP:OPAQUE
-UID:401874430@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401874430/usc-ole-m
- iss
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: CBS\n\nFinal: 0-30\n\nCalendar by Kevin Bowling\nhttp://kev
- inbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261231T220000Z
-DTSTAMP:20270101T040955Z
-DTSTART:20261231T190000Z
-LOCATION:Sun Bowl\, El Paso\, TX\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 SMU at #15 UCLA
-TRANSP:OPAQUE
-UID:401874396@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401874396/smu-ucla
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:TV: ESPN\n\nFinal: 18-22\n\nCalendar by Kevin Bowling\nhttp://k
- evinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
-DTEND:20261231T200000Z
-DTSTAMP:20270101T040955Z
-DTSTART:20261231T170000Z
-LOCATION:Raymond James Stadium\, Tampa\, FL\, USA
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:🏈 #19 Florida at Nebraska
-TRANSP:OPAQUE
-UID:401874429@kevbowl.github.io
-URL:https://www.espn.com/college-football/game/_/gameId/401874429/florida-n
- ebraska
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:TV: TNT\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270101T200000Z
-DTSTAMP:20270101T040955Z
+DTSTAMP:20270101T132716Z
 DTSTART:20270101T170000Z
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
 SEQUENCE:0
@@ -68,7 +24,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\; ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowlin
  g.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T000000Z
-DTSTAMP:20270101T040955Z
+DTSTAMP:20270101T132716Z
 DTSTART:20270101T210000Z
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
 SEQUENCE:0
@@ -83,7 +39,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n
  \nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T040000Z
-DTSTAMP:20270101T040955Z
+DTSTAMP:20270101T132716Z
 DTSTART:20270102T010000Z
 LOCATION:Rose Bowl\, Pasadena\, CA\, USA
 SEQUENCE:0
@@ -95,10 +51,54 @@ URL:https://www.espn.com/college-football/game/_/gameId/401874321/texas-wak
  e-forest
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:TV: ESPN\n\nFinal: 24-35\n\nCalendar by Kevin Bowling\nhttp://k
+ evinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261231T234500Z
+DTSTAMP:20270101T132716Z
+DTSTART:20261231T204500Z
+LOCATION:Allegiant Stadium\, Las Vegas\, NV\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #12 USC at #21 Ole Miss
+TRANSP:OPAQUE
+UID:401874430@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401874430/usc-ole-m
+ iss
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: CBS\n\nFinal: 0-30\n\nCalendar by Kevin Bowling\nhttp://kev
+ inbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261231T220000Z
+DTSTAMP:20270101T132716Z
+DTSTART:20261231T190000Z
+LOCATION:Sun Bowl\, El Paso\, TX\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 SMU at #15 UCLA
+TRANSP:OPAQUE
+UID:401874396@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401874396/smu-ucla
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:TV: ESPN\n\nFinal: 18-22\n\nCalendar by Kevin Bowling\nhttp://k
+ evinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DTEND:20261231T200000Z
+DTSTAMP:20270101T132716Z
+DTSTART:20261231T170000Z
+LOCATION:Raymond James Stadium\, Tampa\, FL\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:🏈 #19 Florida at Nebraska
+TRANSP:OPAQUE
+UID:401874429@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401874429/florida-n
+ ebraska
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T200000Z
-DTSTAMP:20270101T040955Z
+DTSTAMP:20270101T132716Z
 DTSTART:20270102T170000Z
 LOCATION:Camping World Stadium\, Orlando\, FL\, USA
 SEQUENCE:0
@@ -113,7 +113,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\; ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowlin
  g.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270116T033000Z
-DTSTAMP:20270101T040955Z
+DTSTAMP:20270101T132716Z
 DTSTART:20270116T003000Z
 LOCATION:Caesars Superdome\, New Orleans\, LA\, USA
 SEQUENCE:0
