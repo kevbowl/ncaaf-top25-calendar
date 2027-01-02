@@ -7,10 +7,10 @@ X-WR-CALDESC:Top 25 NCAA Football head-to-head matchups only (past 24 hours
   + next 3 weeks).
 X-WR-CALNAME:College Football Top25 H2H
 BEGIN:VEVENT
-DESCRIPTION:TV: ABC\; ESPN\n\n4th 6:16: 7-24\n\nCalendar by Kevin Bowling\n
- http://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
+DESCRIPTION:TV: ABC\; ESPN\n\nFinal: 15-31\n\nCalendar by Kevin Bowling\nht
+ tp://kevinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T000000Z
-DTSTAMP:20270102T001248Z
+DTSTAMP:20270102T031643Z
 DTSTART:20270101T210000Z
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
 SEQUENCE:0
@@ -18,12 +18,14 @@ STATUS:CONFIRMED
 SUMMARY:🏈 #8 BYU at #1 Georgia
 TRANSP:OPAQUE
 UID:401874342-h2h@kevbowl.github.io
+URL:https://www.espn.com/college-football/game/_/gameId/401874342/byu-georg
+ ia
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:TV: TNT\n\nFinal: 21-34\n\nCalendar by Kevin Bowling\nhttp://ke
  vinbowling.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270101T200000Z
-DTSTAMP:20270102T001248Z
+DTSTAMP:20270102T031643Z
 DTSTART:20270101T170000Z
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
 SEQUENCE:0
@@ -38,7 +40,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270102T200000Z
-DTSTAMP:20270102T001248Z
+DTSTAMP:20270102T031643Z
 DTSTART:20270102T170000Z
 LOCATION:Camping World Stadium\, Orlando\, FL\, USA
 SEQUENCE:0
@@ -53,7 +55,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\n\nCalendar by Kevin Bowling\nhttp://kevinbowling.me\n\
  nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270103T000000Z
-DTSTAMP:20270102T001248Z
+DTSTAMP:20270102T031643Z
 DTSTART:20270102T210000Z
 LOCATION:Rose Bowl\, Pasadena\, CA\, USA
 SEQUENCE:0
@@ -68,7 +70,7 @@ BEGIN:VEVENT
 DESCRIPTION:TV: ABC\; ESPN\n\nCalendar by Kevin Bowling\nhttp://kevinbowlin
  g.me\n\nFind a mistake? Email me: hello@kevinbowling.me
 DTEND:20270116T033000Z
-DTSTAMP:20270102T001248Z
+DTSTAMP:20270102T031643Z
 DTSTART:20270116T003000Z
 LOCATION:Caesars Superdome\, New Orleans\, LA\, USA
 SEQUENCE:0
